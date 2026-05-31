@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+
+data/raw/*
+data/processed/*
+data/output/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/output/.gitkeep
+
+*.log
+playwright-report/
+test-results/

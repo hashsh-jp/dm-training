@@ -1,0 +1,20 @@
+{
+  "name": "dm-training-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "tsx scripts/fetch-overpass.ts",
+    "normalize": "tsx scripts/normalize-company.ts",
+    "export": "tsx scripts/export-csv.ts",
+    "pipeline": "npm run fetch -- --bbox 35.651,139.692,35.733,139.809 --tag office=company && npm run normalize && npm run export -- --lookup none"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
