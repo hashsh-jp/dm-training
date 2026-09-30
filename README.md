@@ -2,6 +2,12 @@
 
 OpenStreetMap の Overpass API から条件指定で事業所候補を取得し、会社名・住所を正規化して CSV にまとめる研修用ディレクトリです。最後の法人番号照合は、国税庁法人番号公表サイトの画面検索を少量検証用にブラウザ実行できます。
 
+## 作業前に見るもの
+
+1. `develop-work/AGENTS.md`
+2. `develop-work/be-the-actress/README.md`
+3. このREADME
+
 ## ディレクトリ
 
 ```text
